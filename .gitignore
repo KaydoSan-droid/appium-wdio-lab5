@@ -1,0 +1,7 @@
+node_modules/
+screenshots/
+logs/
+appium-*.log
+app/*.apk
+package-lock.json
+.DS_Store
